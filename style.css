@@ -1,0 +1,76 @@
+@font-face {
+    font-family:digital-7;
+    src: url('digital\ font.ttf');
+}
+
+:root{
+    --light-color:red;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:cursive;
+}
+
+body{
+    height:100vh;
+    width:100vw;
+    background-color:yellow;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items: center;
+    user-select:none;
+    cursor:pointer;
+}
+
+h2{
+    color:blue;
+    font-size:50px;
+    font-weight:400;
+
+}
+
+.frame{
+    width:300px;
+    height:100px;
+    background-color:black;
+    color:white;
+    text-align: center;
+    padding-top:22px;
+    margin:20px;
+    border: 10px solid rgb(55, 0, 255);
+    border-radius:20px;
+    font-size:20px;
+   
+    
+}
+
+.clock{
+    font-family:digital-7;
+    font-size:40px;
+    letter-spacing:3px;
+    text-shadow:0 0 10px var(--light-color);
+    position:relative;
+    
+    
+    
+}
+
+
+
+.clock::before{
+    content:'';
+    position : absolute;
+    left:0;
+    top:0;
+    background-color: red;
+    height:100%;
+    width:100%;
+    opacity:0.1;
+    filter:blur(5px);
+
+}
+
